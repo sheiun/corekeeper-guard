@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.1 (source only, no release zip)
+
+- Added `1.3.1.1-93a1`, the 1.3.1.1 hotfix, to the built-in tested versions, so binding stays on with that build without editing `extra_tested_versions`. The game code CKBind relies on is identical in 1.3.1.0-bf08 and 1.3.1.1-93a1. This covers StartGameRPCSystem, CharacterData, PlayerDisconnectSystem, SerializeWorldSystem, SaveSkillsSystem and PlayerCommand.
+
 ## 0.4.0
 
 - Added `mods/CKGuard/config.ini`, created with the defaults on first start. Settings: `bind_enabled`, `first_join` (new|any), `on_outside_gain` (restore|reject), `refund_outside_losses`, `on_untested_version` (disable|enforce), `extra_tested_versions`.

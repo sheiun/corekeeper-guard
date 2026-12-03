@@ -104,7 +104,7 @@ using EntitiesHash128 = Unity.Entities.Hash128;
 public class CKGuard : IMod
 {
     private const string Prefix = "[CKGuard] 1 ";
-    private const string ModVersion = "0.4.0";
+    private const string ModVersion = "0.4.1";
 
     internal static CKGuard Instance;
     private const float PollSeconds = 1f;

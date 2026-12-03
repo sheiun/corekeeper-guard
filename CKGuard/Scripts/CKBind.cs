@@ -95,7 +95,7 @@ public partial class CKBindSystem : SystemBase
     // ---- configuration ----------------------------------------------------------------------
     private const string ConfigFile = "CKGuard/config.ini";
     // Game versions (Manager.fullVersion) this build was tested on.
-    private static readonly string[] TestedVersions = { "1.3.1.0-bf08" };
+    private static readonly string[] TestedVersions = { "1.3.1.0-bf08", "1.3.1.1-93a1" };
     private const string DefaultConfig =
         "# CKGuard / CKBind settings. Read once when the world loads: restart the server after editing.\n" +
         "# Creating the file CKGuard/bind-off next to this one switches binding off at once (no restart).\n" +

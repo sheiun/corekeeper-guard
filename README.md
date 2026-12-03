@@ -12,7 +12,7 @@ CKGuard is a **server-only** mod that ties characters to one world:
 
 Players don't install anything. The mod is `requiredOn: 2` (server only), so vanilla clients connect as usual.
 
-> **Status: experimental.** It runs on one live server (about 10 players) on Core Keeper **1.3.1.0-bf08** (Steam patch 1.3.1.1). The table under [What has been tested](#what-has-been-tested) shows which paths have been exercised in-game. Read it before you rely on this mod.
+> **Status: experimental.** It runs on one live server (about 10 players) on Core Keeper **1.3.1.1-93a1** (the 1.3.1.1 hotfix), and before that on 1.3.1.0-bf08. The table under [What has been tested](#what-has-been-tested) shows which paths have been exercised in-game. Read it before you rely on this mod.
 
 ## Contents
 
@@ -52,7 +52,7 @@ After a restart, the server log should contain:
 ```
 Successfully compiled CKGuard safetyCheck=True
 [CKGuard] 1 hello t=... ver=0.4.0 poll=1 snap=60
-[CKGuard] 1 bind t=... act=ready world=<world guid> records=0 loaded=1 order=ok ver=1.3.1.0-bf08 tested=1 enforce=1 first_join=new on_gain=restore refund=0
+[CKGuard] 1 bind t=... act=ready world=<world guid> records=0 loaded=1 order=ok ver=1.3.1.1-93a1 tested=1 enforce=1 first_join=new on_gain=restore refund=0
 ```
 
 - `order=ok`: the check runs before the game handles the join. Anything else means it cannot block joins.
@@ -187,7 +187,7 @@ CKBind reads internal game data: the join request, the character save format and
 
 ## What has been tested
 
-Tested in-game on 1.3.1.0-bf08 (one server, about 10 players):
+Tested in-game on 1.3.1.0-bf08 (one server, about 10 players). It also runs on 1.3.1.1-93a1 (the 1.3.1.1 hotfix); the game code CKBind relies on is identical in both builds:
 
 - ✅ An old character was refused (`why=played+skills+items+talents`); new characters were bound.
 - ✅ A bound character that played single-player and came back: outside items never entered (`inv=kept`), and XP above the record was set back.
