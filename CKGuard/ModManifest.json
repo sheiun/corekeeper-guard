@@ -1,0 +1,21 @@
+{
+    "guid": "a3783858a954455e8be82572f78eb8d0",
+    "name": "CKGuard",
+    "displayName": "CK Guard (server log observer + world-bound characters)",
+    "skipSafetyChecks": false,
+    "disableScripts": false,
+    "accessesExtraAssemblies": true,
+    "disableHarmonyPatching": true,
+    "requiredOn": 2,
+    "files": [
+        {
+            "path": "Scripts/CKGuard.cs",
+            "guid": "1fd3afcf9e414809858bdbeb1259bef2"
+        },
+        {
+            "path": "Scripts/CKBind.cs",
+            "guid": "7c2e5b0d4f8a4e6b9d1c3a5f7e9b2d40"
+        }
+    ],
+    "dependencies": []
+}
